@@ -33,7 +33,7 @@ Three parallel review branches, majority-vote consensus, and a bounded revise lo
 cleanly instead of spinning.
 
 ```kotlin
-fun contentPipeline() = workflow("content-pipeline") {
+workflow("content-pipeline") {
     agents {
         agent("writer")   { role = "Content Writer";   model = Models.CLAUDE_HAIKU_4_5 }
         agent("reviewer") { role = "Content Reviewer"; model = Models.GEMINI_3_1_PRO }
@@ -70,7 +70,7 @@ fun contentPipeline() = workflow("content-pipeline") {
 
 | Module                                                                                    | Role                                                                                                        |
 |:------------------------------------------------------------------------------------------|:------------------------------------------------------------------------------------------------------------|
-| **[hensu-dsl](https://github.com/hensu-project/hensu/tree/main/hensu-dsl)**               | Type-safe Kotlin DSL – compiles `.kt` workflow definitions into portable JSON artifacts                     |
+| **[hensu-dsl](https://github.com/hensu-project/hensu/tree/main/hensu-dsl)**               | Type-safe Kotlin DSL – compiles `.workflow.kts` workflow definitions into portable JSON artifacts                     |
 | **[hensu-core](https://github.com/hensu-project/hensu/tree/main/hensu-core)**             | Zero-dependency Java engine – state transitions, rubric evaluation, agent orchestration                     |
 | **[hensu-cli](https://github.com/hensu-project/hensu/tree/main/hensu-cli)**               | Local runtime – `run`, `build`, `push`, `attach`; runs catalog commands under an OS sandbox; warm daemon    |
 | **[hensu-server](https://github.com/hensu-project/hensu/tree/main/hensu-server)**         | Multi-tenant GraalVM native server – tenant relays pull every tool call from any node                       |
