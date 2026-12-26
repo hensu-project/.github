@@ -68,13 +68,14 @@ workflow("content-pipeline") {
 
 ## Modules
 
-| Module                                                                                    | Role                                                                                                        |
-|:------------------------------------------------------------------------------------------|:------------------------------------------------------------------------------------------------------------|
-| **[hensu-dsl](https://github.com/hensu-project/hensu/tree/main/hensu-dsl)**               | Type-safe Kotlin DSL – compiles `.workflow.kts` workflow definitions into portable JSON artifacts                     |
-| **[hensu-core](https://github.com/hensu-project/hensu/tree/main/hensu-core)**             | Zero-dependency Java engine – state transitions, rubric evaluation, agent orchestration                     |
-| **[hensu-cli](https://github.com/hensu-project/hensu/tree/main/hensu-cli)**               | Local runtime – `run`, `build`, `push`, `attach`; runs catalog commands under an OS sandbox; warm daemon    |
-| **[hensu-server](https://github.com/hensu-project/hensu/tree/main/hensu-server)**         | Multi-tenant GraalVM native server – tenant relays pull every tool call from any node                       |
-| **[hensu-mcp](https://github.com/hensu-project/hensu/tree/main/hensu-mcp)**               | Runtime-agnostic MCP protocol layer – JSON-RPC messages, schema conversion, result rendering                |
+| Module                                                                            | Role                                                                                                                                     |
+|:----------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------|
+| **[hensu-dsl](https://github.com/hensu-project/hensu/tree/main/hensu-dsl)**       | Type-safe Kotlin DSL – compiles `.workflow.kts` workflow definitions into portable JSON artifacts                                        |
+| **[hensu-core](https://github.com/hensu-project/hensu/tree/main/hensu-core)**     | Zero-dependency Java engine – state transitions, rubric evaluation, agent orchestration                                                  |
+| **[hensu-cli](https://github.com/hensu-project/hensu/tree/main/hensu-cli)**       | Local runtime – `run`, `build`, `push`, `attach`; runs catalog commands under an OS sandbox; warm daemon                                 |
+| **[hensu-server](https://github.com/hensu-project/hensu/tree/main/hensu-server)** | Multi-tenant GraalVM native server – tenant relays pull every tool call from any node                                                    |
+| **[hensu-mcp](https://github.com/hensu-project/hensu/tree/main/hensu-mcp)**       | Runtime-agnostic MCP protocol layer – JSON-RPC messages, schema conversion, result rendering                                             |
+| **[hensu-relay](https://github.com/hensu-project/hensu/tree/main/hensu-relay)**   | Tenant-hosted MCP relay – publishes a tenant's MCP servers to a server and runs the tool calls its workflows make; opens no inbound port |
 
 ---
 
